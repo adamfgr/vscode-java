@@ -4,14 +4,4 @@ PRODID:-//FocusPolicyService//Adam Griffiths WFH and Holidays//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Adam Griffiths WFH and Holidays
 X-WR-TIMEZONE:Europe/London
-BEGIN:VEVENT
-UID:97daa983a1ff4abc3375a0ca-holiday@focuspolicy.local
-DTSTAMP:20261229T000014Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20270101
-SUMMARY:Adam Griffiths (Annual Leave - 7 days)
-DESCRIPTION:Filtered from BambooHR for Adam Griffiths. Category: Holiday.
-CATEGORIES:Holiday
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
